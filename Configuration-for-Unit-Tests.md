@@ -1,3 +1,5 @@
+# Configuration for Unit Tests
+
 For testing purposes, you can now construct a `ServerConfig` object programmatically without needing to parse a configuration file string. This makes tests cleaner, faster, and less prone to syntax errors.
 
 ### The New Approach: Programmatic Configuration
