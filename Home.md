@@ -1,1 +1,1 @@
-Welcome to the ServerX wiki!
+[How to use config in unit tests](Configuration-for-Unit-Tests)
